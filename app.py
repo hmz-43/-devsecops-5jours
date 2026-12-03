@@ -15,7 +15,7 @@ def get_db():
 
 @app.get("/")
 def accueil():
-    return {"message": "Bienvenue dans la librairie"}
+    return {"message": "Bienvenue dans la librairie de Hamza"}
 
 
 @app.get("/livres")
